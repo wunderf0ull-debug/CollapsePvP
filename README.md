@@ -3,7 +3,7 @@ All Rights Reserved.
 
 1. Ownership
 
-This software, including but not limited to its source code, compiled binaries, assets, resources, documentation, algorithms, designs, user interfaces, networking protocols, and any related materials (collectively referred to as the "Software"), is the exclusive property of Enough Visuals and its authors.
+This software, including but not limited to its source code, compiled binaries, assets, resources, documentation, algorithms, designs, user interfaces, networking protocols, and any related materials (collectively referred to as the "Software"), is the exclusive property of Collapse and its authors.
 
 2. Restrictions
 
