@@ -1,4 +1,4 @@
-Copyright (c) 2026 Collapse Client.
+Copyright (c) 2026 AtmosphericsPlus.
 All Rights Reserved.
 
 1. Ownership
